@@ -51,19 +51,10 @@
             "description": "View your solve statistics and trends"
         },
         {
-            "name": "Settings",
-            "short_name": "Settings",
-            "url": "/settings",
-            "description": "Configure timer and theme preferences"
-        }
-    ],
-    "screenshots": [
-        {
-            "src": "screenshot.png",
-            "sizes": "1280x800",
-            "type": "image/png",
-            "form_factor": "wide",
-            "label": "JrTimer desktop interface — speedcubing timer with 3D visualization and session list"
+            "name": "Speedcubing Guide",
+            "short_name": "Guide",
+            "url": "/guide",
+            "description": "Learn speedcubing methods, WCA rules, and timer shortcuts"
         }
     ],
     "related_applications": [],

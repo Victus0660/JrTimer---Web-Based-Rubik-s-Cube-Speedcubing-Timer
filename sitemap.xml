@@ -3,139 +3,139 @@
    <!-- Core Pages -->
    <url>
       <loc>https://jrtimer.jrcompany.uk/</loc>
-      <lastmod>2026-08-19</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>daily</changefreq>
       <priority>1.0</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/guide.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/guide</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/analytics.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/analytics</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/about.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/about</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
 
    <!-- WCA Official Puzzle Events -->
    <url>
-      <loc>https://jrtimer.jrcompany.uk/3x3.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/3x3</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/2x2.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/2x2</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/4x4.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/4x4</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/5x5.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/5x5</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/6x6.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/6x6</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/7x7.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/7x7</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/pyraminx.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/pyraminx</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/megaminx.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/megaminx</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/skewb.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/skewb</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/square1.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/square1</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/clock.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/clock</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
 
    <!-- Specialty WCA Events -->
    <url>
-      <loc>https://jrtimer.jrcompany.uk/333oh.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/333oh</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/333bld.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/333bld</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/444bld.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/444bld</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/555bld.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/555bld</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/333fmc.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/333fmc</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
 
    <!-- Legal / Policy Pages -->
    <url>
-      <loc>https://jrtimer.jrcompany.uk/privacy.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/privacy</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>yearly</changefreq>
       <priority>0.3</priority>
    </url>
    <url>
-      <loc>https://jrtimer.jrcompany.uk/terms.html</loc>
-      <lastmod>2026-08-19</lastmod>
+      <loc>https://jrtimer.jrcompany.uk/terms</loc>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>yearly</changefreq>
       <priority>0.3</priority>
    </url>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found &mdash; JrTimer</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/icon-192.png">
+    <link rel="stylesheet" href="/tailwind.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white min-h-screen flex flex-col">
+    <header class="flex items-center justify-between px-4 sm:px-6 py-3 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+        <a href="/" class="flex items-center gap-2 font-extrabold text-lg tracking-tight text-slate-900 dark:text-white">
+            <span class="material-symbols-outlined text-primary text-2xl">timer</span>
+            <span>JrTimer</span>
+        </a>
+        <nav class="flex items-center gap-4 text-sm font-medium text-slate-600 dark:text-slate-300">
+            <a href="/" class="hover:text-primary transition-colors">Timer</a>
+            <a href="/analytics" class="hover:text-primary transition-colors">Analytics</a>
+            <a href="/guide" class="hover:text-primary transition-colors">Guide</a>
+            <a href="/about" class="hover:text-primary transition-colors">About</a>
+        </nav>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center p-6">
+        <div class="max-w-lg w-full text-center bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-8 shadow-sm">
+            <div class="font-mono text-6xl font-bold text-primary mb-3">404</div>
+            <h1 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white">404 — Page Not Found</h1>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+                The page you are looking for does not exist or has been moved. Return to JrTimer to continue your speedcubing session.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <a href="/" class="inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-bold rounded-xl shadow-sm hover:opacity-90 transition-opacity">
+                    <span class="material-symbols-outlined text-[18px]">timer</span>
+                    <span>Back to Timer</span>
+                </a>
+                <a href="/guide" class="inline-flex items-center gap-2 px-4 py-2.5 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold rounded-xl hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">menu_book</span>
+                    <span>Guide</span>
+                </a>
+                <a href="/analytics" class="inline-flex items-center gap-2 px-4 py-2.5 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold rounded-xl hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">analytics</span>
+                    <span>Analytics</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-6 px-4 text-center text-xs text-slate-500 border-t border-slate-200 dark:border-slate-800">
+        &copy; 2025&ndash;2026 JrTimer. Free open-source speedcubing application.
+    </footer>
+    <script>
+        try {
+            const s = JSON.parse(localStorage.getItem('jrtimer_settings') || '{}');
+            if (s.theme === 'dark') {
+                document.documentElement.classList.remove('light');
+                document.documentElement.classList.add('dark');
+            }
+        } catch (e) {}
+    </script>
+</body>
+</html>

@@ -147,22 +147,22 @@ async function initApp() {
 
     // ─── Puzzle Visualizer & Event Setup ─────────────────────────────────────
     const EVENT_PAGE_MAP = {
-        '333': 'index.html',
-        '222': '2x2.html',
-        '444': '4x4.html',
-        '555': '5x5.html',
-        '666': '6x6.html',
-        '777': '7x7.html',
-        'pyram': 'pyraminx.html',
-        'minx': 'megaminx.html',
-        'skewb': 'skewb.html',
-        'sq1': 'square1.html',
-        'clock': 'clock.html',
-        '333oh': '333oh.html',
-        '333bf': '333bld.html',
-        '444bf': '444bld.html',
-        '555bf': '555bld.html',
-        '333fm': '333fmc.html'
+        '333': '/',
+        '222': '/2x2',
+        '444': '/4x4',
+        '555': '/5x5',
+        '666': '/6x6',
+        '777': '/7x7',
+        'pyram': '/pyraminx',
+        'minx': '/megaminx',
+        'skewb': '/skewb',
+        'sq1': '/square1',
+        'clock': '/clock',
+        '333oh': '/333oh',
+        '333bf': '/333bld',
+        '444bf': '/444bld',
+        '555bf': '/555bld',
+        '333fm': '/333fmc'
     };
 
     let currentEvent = (eventSelect && eventSelect.value) ? eventSelect.value : (new URLSearchParams(window.location.search).get('event') || '333');
@@ -481,9 +481,11 @@ async function initApp() {
     if (mobileEventSelect) mobileEventSelect.addEventListener('change', handleEventChange);
 
     window.addEventListener('popstate', () => {
-        const path = window.location.pathname.split('/').pop() || 'index.html';
+        let path = window.location.pathname.replace(/\.html$/, '');
+        if (path.length > 1) path = path.replace(/\/+$/, '');
+        if (path === '' || path === '/index' || path === '/3x3') path = '/';
         for (const [evt, page] of Object.entries(EVENT_PAGE_MAP)) {
-            if (page === path || (path === '' && page === 'index.html')) {
+            if (page === path) {
                 currentEvent = evt;
                 if (eventSelect)       eventSelect.value = evt;
                 if (mobileEventSelect) mobileEventSelect.value = evt;
